@@ -1,0 +1,15 @@
+{
+  "name": "elfide",
+  "version": "1.0.0",
+  "description": "Kendi dilim için basit bir IDE",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "electron": "^37.0.0",
+    "monaco-editor": "^0.55.1"
+  }
+}
